@@ -3,12 +3,12 @@
 
 An end-to-end machine learning system that predicts a student's stress level (**Low**, **Medium**, or **High**) from psychological, physiological, environmental, academic, and social factors. It includes a deployed web app, a REST API, and a pipeline for uploading new data and retraining the model.
 
-**Author:** Nazira Umucyo, BSc Software Engineering (Machine Learning), African Leadership University
+**Author:** Nazira Umucyo
 
 | | |
 |---|---|
 | 🌐 **Live app** | https://student-stress-mlop-ercwtgqd8pjusgiowdmofw.streamlit.app/ |
-| 🎥 **Video demo** | _Add YouTube link here_ |
+| 🎥 **Video demo** | https://youtu.be/ywhJtrORJSk |
 | 📓 **Notebook** | [`notebook/stress_prediction.ipynb`](notebook/stress_prediction.ipynb) |
 
 > ⚠️ This is an **educational screening tool, not a diagnostic tool**. It does not replace a mental health professional.
